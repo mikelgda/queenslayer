@@ -1,6 +1,6 @@
 # Queens - LinkedIn Puzzle Game
 
-An implementation of the LinkedIn Queens puzzle game with real-time visualization using Pygame.
+An implementation of the LinkedIn Queens puzzle game with real-time visualization using Pygame. Solve it *fast* and make your friends mad.
 
 ## Game Rules
 
