@@ -1,0 +1,16 @@
+[project]
+name = "queens"
+version = "0.1.0"
+description = "LinkedIn Queens puzzle game implementation with real-time visualization"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "pygame>=2.6.1",
+    "selenium>=4.41.0",
+    "webdriver-manager>=4.0.2",
+]
+
+[project.optional-dependencies]
+dev = [
+]
